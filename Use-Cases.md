@@ -2,7 +2,7 @@ Work in Progress
 
 ## Use Case 1: Simon, Veranstalter
 
-Simon, Besitzer einer Veranstaltungsfirma, befindet sich momentan in der Organisation und Planung seines nächsten Events. Deshalb legt Simon seine Veranstaltung, unter Berücksichtigung der wichtigsten Kerndaten, in unserem Webservice an. Nach Zuteilung seiner eigenen Mitarbeiter zum entstandenen Dienstplan merkt er jedoch, dass sein eigenes Personal nicht ausreicht. Daher liefert das System Simon anhand von den gesuchten Bereichen im Dienstplan Vorschläge für qualifizierte Arbeitskräfte. Nachdem die Befüllung des Dienstplans ein schneller und erfolgreicher Vorgang war erwartet Simon nun gespannt und ohne Sorge bezüglich der Arbeitskräfte sein anstehendes Event.
+Simon, Besitzer einer Veranstaltungsfirma, befindet sich momentan in der Organisation und Planung seines nächsten Events. Deshalb legt Simon seine Veranstaltung, unter Berücksichtigung der wichtigsten Kerndaten, in unserem Webservice an. Nach Zuteilung seiner eigenen Mitarbeiter zum entstandenen Dienstplan merkt er jedoch, dass sein eigenes Personal nicht ausreicht. Daher liefert das System Simon anhand von den gesuchten Bereichen im Dienstplan Vorschläge für qualifizierte Arbeitskräfte. Nachdem die Befüllung des Dienstplans ein schneller und erfolgreicher Vorgang war, erwartet Simon nun gespannt und ohne Sorge bezüglich der Arbeitskräfte sein anstehendes Event.
 
 ## Use Case 2: David, Arbeiter (sollen sich auch einzelne Arbeitskräfte ohne dahinterstehende Firmen anmelden können?)
 
