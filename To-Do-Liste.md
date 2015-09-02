@@ -1,7 +1,9 @@
 # To-Do-Liste
-
-- [ ] Ressource User: bisherige Erfahrungen anders modellieren?
+- [ ] Package.JSON
+- [ ] Use-Cases sollen machbar / erfolgreich durchspielbar
+- [ ] Erfahrungen einzelner Nutzer ummodellieren (Liste auswählbarer Erfahrungen mit Skala von 1-10)
 - [ ] Abwägung wegen den Ressourcen (siehe auch Dokumentations-Abgabe: https://www.medieninformatik.fh-koeln.de/w/index.php/Web-basierte_Anwendungen_2:_Verteilte_Systeme#Arbeitsergebnisse_und_Bewertung)
-- [ ] Überlegungen wegen Redundanzuvermeidung bezüglich companies (Nutzung von Links in irgendeiner Weise statt der IDs?)
-- [ ] schlechte Modellierung der Erfahrungen bei Usern? (Vllt andere Möglichkeit, Vllt auch nur wenige Möglichkeiten vorher festlegen?)
-- [ ] Dienstnutzer
+- [ ] Redundanzvermeidung durch Links statt Benutzer-IDs oder ähnlichem ?
+- [ ] Anlegen von Nutzern / Firmen möglich (aber mit Restriktionen)
+- [ ] nach Anlegen von Sachen dynamisches Nachladen (AJAX)
+- [ ] Dokumentation
