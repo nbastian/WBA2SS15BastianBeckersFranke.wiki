@@ -1,5 +1,3 @@
-# WBA2SS15BastianBeckersFranke
-
 ## User-Ressource
 
 ### Attribute
