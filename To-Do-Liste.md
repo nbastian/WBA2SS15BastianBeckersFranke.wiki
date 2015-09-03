@@ -7,3 +7,4 @@
 - [ ] Anlegen von Nutzern / Firmen möglich (aber mit Restriktionen)
 - [ ] nach Anlegen von Sachen dynamisches Nachladen (AJAX)
 - [ ] Dokumentation
+- [ ] Roster Post?
